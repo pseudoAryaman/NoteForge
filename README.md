@@ -76,8 +76,8 @@ Access the environment at `http://localhost:3000`.
 
 Developed with ❤️ and strategic vision by:
 
-- **[Vikas Thakur](https://github.com/vikasthakurr)** — *Elite Software Architect & Visionary*
-- **[Jayan Gupta](https://github.com/jayangupta)** — *Lead Data Scientist & Optimization Strategist*
+- **[Aryaman](https://github.com/pseudoAryaman)** — *Elite Software Architect & Visionary*
+
 
 We welcome technical contributions that push the boundaries of AI-driven productivity. 
 
