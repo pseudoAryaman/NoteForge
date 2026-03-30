@@ -56,7 +56,7 @@ Export your intellectual assets to industry-standard formats with a single click
 ### 2. Setup
 ```bash
 # Clone the core repository
-git clone https://github.com/vikasthakurr/notes-maker.git
+git clone https://github.com/pseudoAryaman/NoteForge.git
 
 # Navigate and install dependencies
 cd notes-maker
@@ -72,11 +72,11 @@ Access the environment at `http://localhost:3000`.
 
 ---
 
-## 🤝 Collaborative Engineering
+## 🤝 Engineering
 
 Developed with ❤️ and strategic vision by:
 
-- **[Aryaman](https://github.com/pseudoAryaman)** — *Elite Software Architect & Visionary*
+- **[Aryaman](https://github.com/pseudoAryaman)** — *MERN stack developer*
 
 
 We welcome technical contributions that push the boundaries of AI-driven productivity. 
